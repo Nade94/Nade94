@@ -1,6 +1,6 @@
 ## Hi, I'm Nade 👋
 
-Data analyst with veterinary domain expertise, based in Barcelona. I hold a Master's in Veterinary Medicine and spent four years working with clinical and laboratory data in microbiology, immunology, and emergency veterinary practice. Today I build analyses in SQL, Python, and Tableau, and I use clinical judgement to check data quality and read results in context.
+Data analyst with veterinary domain expertise, based in Barcelona. I hold a Master's in Veterinary Medicine and spent four years working with clinical and laboratory data in microbiology, immunology, and emergency veterinary practice. Today I build analyses in SQL, Python, and Tableau, and I use clinical judgement to check data quality and read results in context. I am certified in Good Clinical Practice (ICH E6(R3), 2026).
 
 Open to data analyst and clinical data roles in Barcelona or remote.
 
