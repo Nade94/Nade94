@@ -4,6 +4,8 @@ Data analyst with veterinary domain expertise, based in Barcelona. I hold a Mast
 
 Open to data analyst and clinical data roles in Barcelona or remote.
 
+I write about my analyses on my blog: [nade94.github.io](https://nade94.github.io)
+
 ---
 
 ## Projects
@@ -28,4 +30,4 @@ Open to data analyst and clinical data roles in Barcelona or remote.
 ---
 
 ## Contact
-[LinkedIn](https://www.linkedin.com/in/nade-cvetanovska-60437521a/)
+[LinkedIn](https://www.linkedin.com/in/nade-cvetanovska-60437521a/) · [Blog](https://nade94.github.io)
